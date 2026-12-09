@@ -21,7 +21,7 @@ jobs:
   # main-green gate requires main's full run, macOS included, to have passed on the released commit.
   build:
     if: github.event_name != 'release'
-    uses: nullean/.github/.github/workflows/dotnet-ci.yml@e21d5f59405aa7078e51825cd4c407191e28562f # v1.6.1
+    uses: nullean/.github/.github/workflows/dotnet-ci.yml@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
     permissions:
       contents: read
     with:
@@ -33,7 +33,7 @@ jobs:
       packages-path: build/output
 
   zizmor:
-    uses: nullean/.github/.github/workflows/zizmor.yml@e21d5f59405aa7078e51825cd4c407191e28562f # v1.6.1
+    uses: nullean/.github/.github/workflows/zizmor.yml@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
     permissions:
       contents: read
 
@@ -65,7 +65,7 @@ jobs:
   release:
     if: github.event_name == 'release'
     needs: zizmor
-    uses: nullean/.github/.github/workflows/release.yml@e21d5f59405aa7078e51825cd4c407191e28562f # v1.6.1
+    uses: nullean/.github/.github/workflows/release.yml@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
     permissions:
       actions: read # the main-green gate reads main's runs
       contents: write
@@ -87,7 +87,7 @@ jobs:
         with:
           name: release-packages
           path: packages
-      - uses: nullean/.github/actions/nuget-publish@e21d5f59405aa7078e51825cd4c407191e28562f # v1.6.1
+      - uses: nullean/.github/actions/nuget-publish@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
         with:
           user: ${{ secrets.NUGET_USER }}
           packages-path: packages
