@@ -9,7 +9,7 @@
     <!-- Rx 7 pulls System.Threading.Tasks.Extensions 4.6.3, which no longer supports net461; 6.1.0 is the last that fits -->
     <PackageVersion Include="System.Reactive" Version="6.1.0" Condition="'$(TargetFramework)' == 'net461'" />
     <!-- Proc.Fs's floor for consumers, which the tests and build/scripts use too -->
-    <PackageVersion Include="FSharp.Core" Version="11.0.101" />
+    <PackageVersion Include="FSharp.Core" Version="11.0.102" />
     <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net40" Version="1.0.3" />
     <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies.net461" Version="1.0.3" />
     <PackageVersion Include="MinVer" Version="8.0.0" />
@@ -19,7 +19,7 @@
   <ItemGroup>
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="CsCheck" Version="5.0.2" />
-    <PackageVersion Include="TUnit" Version="1.90.2" />
+    <PackageVersion Include="TUnit" Version="1.90.6" />
   </ItemGroup>
 
   <!-- build/scripts -->
